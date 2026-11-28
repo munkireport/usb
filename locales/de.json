@@ -1,5 +1,5 @@
 {
-    "bus_power": "mAh verfügbar",
+    "bus_power": "Zugewiesene Leistung",
     "bus_power_used": "mAh benutzt",
     "camera": "Kamera",
     "clienttab": "USB Devices",
@@ -15,6 +15,21 @@
     "type": "Device-Typ",
     "usbtype": "USB-Device-Typen",
     "vendor_id": "Vendor ID",
+    "product_id": "Produkt-ID",
+    "product_version": "Produktversion",
+    "location_id": "Standort",
+    "parent_hub": "Verbunden über",
     "devices": "USB Devices",
-    "report": "USB Report"
+    "timestamp": "Zuletzt verbunden",
+    "connected": "Aktuell verbunden",
+    "online": "Online",
+    "offline": "Offline",
+    "no_online": "Keine online USB-Geräte",
+    "no_offline": "Keine offline USB-Geräte",
+    "report": "USB Report",
+    "tooltips": {
+        "usb_devices": "Häufigste USB-Gerätenamen in der Flotte.",
+        "usb_types": "USB-Geräte nach Typ (Hub, Tastatur, Speicher, …).",
+        "usb_manufacturers": "USB-Geräte nach Hersteller."
+    }
 }
