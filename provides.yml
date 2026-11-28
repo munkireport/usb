@@ -1,4 +1,3 @@
-icon: fa-usb
 client_tabs:
     usb-tab:
         view: usb_tab

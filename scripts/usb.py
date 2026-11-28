@@ -5,7 +5,6 @@ USB device info for munkireport.
 Will return all Mice, Keyboards, and Trackpads connected along with
 manufacturer, name, if internal.
 
-Version: 2 - SPUSBHostDataType fallback; product/location/parent hub fields
 """
 VERSION = '2'
 
@@ -15,7 +14,6 @@ import plistlib
 import sys
 import re
 
-sys.path.insert(0, '/usr/local/munki')
 sys.path.insert(0, '/usr/local/munkireport')
 
 from munkilib import FoundationPlist
