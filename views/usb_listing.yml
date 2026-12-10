@@ -12,7 +12,10 @@ table:
   - {i18n_header: usb.type, column: usb.type}
   - {i18n_header: usb.manufacturer, column: usb.manufacturer}
   - {i18n_header: usb.vendor_id, column: usb.vendor_id}
-  - {i18n_header: usb.connected, column: usb.connected, formatter: format_usb_yes_no}
+  - {i18n_header: usb.product_id, column: usb.product_id, formatter: format_usb_product_id}
+  - {i18n_header: usb.product_version, column: usb.product_version}
+  - {i18n_header: usb.location_id, column: usb.location_id, formatter: format_usb_location_id}
+  - {i18n_header: usb.connected, column: usb.connected, formatter: format_usb_yes_no, sort: desc}
   - {i18n_header: usb.device_speed, column: usb.device_speed}
   - {i18n_header: usb.device_speed_bps, column: usb.device_speed_bps}
   - {i18n_header: usb.internal, column: usb.internal, formatter: format_usb_internal}

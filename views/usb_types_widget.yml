@@ -2,6 +2,7 @@ type: scrollbox
 widget_id: usb-types-widget
 api_url: /module/usb/get_usb_types
 i18n_title: usb.usbtype
+i18n_tooltip: usb.tooltips.usb_types
 icon: fa-usb
 listing_link: /show/listing/usb/usb
 search_key: type

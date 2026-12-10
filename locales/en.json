@@ -1,5 +1,5 @@
 {
-    "bus_power": "Available mAh",
+    "bus_power": "Power Allocated",
     "bus_power_used": "Used mAh",
     "camera": "Camera",
     "clienttab": "USB Devices",
@@ -17,8 +17,21 @@
     "type": "Device Type",
     "usbtype": "USB Device Types",
     "vendor_id": "Vendor ID",
+    "product_id": "Product ID",
+    "product_version": "Product Version",
+    "location_id": "Location",
+    "parent_hub": "Connected Via",
     "devices": "USB Devices",
     "timestamp": "Was Last Connected",
     "connected": "Currently Connected",
-    "report": "USB Report"
+    "online": "Online",
+    "offline": "Offline",
+    "no_online": "No online USB devices",
+    "no_offline": "No offline USB devices",
+    "report": "USB Report",
+    "tooltips": {
+        "usb_devices": "Which USB device names appear most across the fleet.",
+        "usb_types": "USB devices grouped by type (hub, keyboard, storage, …).",
+        "usb_manufacturers": "USB devices grouped by manufacturer."
+    }
 }
