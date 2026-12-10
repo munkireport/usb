@@ -1,6 +1,6 @@
 <div id="usb-tab"></div>
 
-<h2><span data-i18n="usb.clienttab"></span></h2>
+<h2 data-i18n="usb.clienttab"></h2>
 <div style="clear: both"></div>
 
 <!-- Sub-tabs for Online and Offline USB Devices -->

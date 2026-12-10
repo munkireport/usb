@@ -14,7 +14,6 @@ import plistlib
 import sys
 import re
 
-sys.path.insert(0, '/usr/local/munkireport')
 
 from munkilib import FoundationPlist
 

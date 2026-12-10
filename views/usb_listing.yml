@@ -1,4 +1,4 @@
-i18n_title: usb.devices
+i18n_title: usb.reporttitle
 js_link: module/usb/js/usb
 not_null_column: usb.name
 table:
