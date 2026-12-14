@@ -15,6 +15,8 @@ import sys
 import re
 
 
+sys.path.insert(0, '/usr/local/munkireport')
+
 from munkilib import FoundationPlist
 
 def get_usb_info():
