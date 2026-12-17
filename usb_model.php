@@ -54,9 +54,9 @@ class Usb_model extends \Model {
             // Set all USB devices to "0" for not connected, but only if we're keeping historical devices
             $sql = "UPDATE `usb` 
                     SET `connected` = '0'
-                    WHERE `serial_number` = '$this->serial_number' AND `name` <> 'T2Bus' AND `name` <> 'Internal Memory Card Reader'";
+                    WHERE `serial_number` = ? AND `name` <> 'T2Bus' AND `name` <> 'Internal Memory Card Reader'";
                     // Never set T2Bus and Internal Memory Card Reader as not connected
-            $this->query($sql);
+            $this->query($sql, array($this->serial_number));
         }
 
         // Delete internal devices if we don't want to keep those
