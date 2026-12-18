@@ -39,3 +39,8 @@ Table Schema
 * device_speed_bps - varchar(128) - USB device speed
 * timestamp - bigint - Timestamp of when USB device was last detected
 * connected - boolean - If device is currently connected
+* product_id - varchar(255) - USB product ID
+* product_version - varchar(255) - USB product version
+* location_id - varchar(255) - USB location ID
+* parent_hub - varchar(255) - Parent hub name
+* parent_location_id - varchar(255) - Parent hub location ID

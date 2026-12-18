@@ -9,24 +9,24 @@
 class Usb_controller extends Module_controller
 {
 
-    /*** Protect methods with auth! ****/
-    function __construct()
-    {
-        // Store module path
-        $this->module_path = dirname(__FILE__);
-    }
+	/*** Protect methods with auth! ****/
+	function __construct()
+	{
+		// Store module path
+		$this->module_path = dirname(__FILE__);
+	}
 
-    /**
-     * Default method
-     * @author miqviq
-     *
-     **/
-    function index()
-    {
-        echo "You've loaded the usb module!";
-    }
+	/**
+	 * Default method
+	 * @author miqviq
+	 *
+	 **/
+	function index()
+	{
+		echo "You've loaded the usb module!";
+	}
 
-    /**
+	/**
      * Get USB device names for widget
      *
      * @return void
@@ -79,8 +79,8 @@ class Usb_controller extends Module_controller
 
         jsonView($out);
      }
-
-    /**
+    
+	/**
      * Retrieve data in json format
      *
      **/
@@ -89,14 +89,14 @@ class Usb_controller extends Module_controller
         // Remove non-serial number characters
         $serial_number = preg_replace("/[^A-Za-z0-9_\-]/", '', $serial_number);
 
-        $sql = "SELECT `name`, `type`, `manufacturer`, `vendor_id`, `device_speed`, `device_speed_bps`, `internal`, `media`, `bus_power`, `bus_power_used`, `extra_current_used`, `usb_serial_number`, `connected`, usb.timestamp
+        $sql = "SELECT `name`, `type`, `manufacturer`, `vendor_id`, `product_id`, `product_version`, `location_id`, `parent_hub`, `parent_location_id`, `device_speed`, `device_speed_bps`, `internal`, `media`, `bus_power`, `bus_power_used`, `extra_current_used`, `usb_serial_number`, `connected`, usb.timestamp
                     FROM usb
                     LEFT JOIN reportdata USING (serial_number)
                     ".get_machine_group_filter()."
-                    AND serial_number = '$serial_number'";
+                    AND serial_number = ?";
 
         $queryobj = new Usb_model;
-        jsonView($queryobj->query($sql));
+        jsonView($queryobj->query($sql, [$serial_number]));
     }
-        
+		
 } // END class Usb_controller
