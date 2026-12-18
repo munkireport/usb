@@ -6,8 +6,6 @@ Will return all Mice, Keyboards, and Trackpads connected along with
 manufacturer, name, if internal.
 
 """
-VERSION = '2'
-
 import subprocess
 import os
 import plistlib
